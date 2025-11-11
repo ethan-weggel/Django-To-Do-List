@@ -1,0 +1,111 @@
+:root {
+  --bg: #f7f7f8;
+  --card: #ffffff;
+  --text: #111111;
+  --muted: #dcdcdc;
+  --accent: #111111;      /* black header/plus outline */
+  --danger: #8b0000;      /* dark red for the X */
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  margin: 0;
+}
+
+.container {
+  max-width: 720px;
+  margin: 6vh auto;
+  padding: 24px;
+  background: var(--card);
+  border: 1px solid var(--muted);
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+#title {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #000; /* explicitly black as requested */
+}
+
+.add-btn {
+  inline-size: 44px;
+  block-size: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  font-size: 26px;
+  line-height: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform 120ms ease, background 120ms ease, color 120ms ease;
+}
+.add-btn:hover,
+.add-btn:focus-visible {
+  background: var(--accent);
+  color: #fff;
+  transform: translateY(-1px);
+}
+.add-btn:active { transform: translateY(0); }
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--muted);
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 8px 12px 12px;
+  border-bottom: 1px solid var(--muted);
+}
+
+.todo-input {
+  flex: 1;
+  font-size: 1rem;
+  padding: 10px 12px;
+  border: 1px solid transparent;
+  background: transparent;
+  outline: none;
+  border-radius: 10px;
+}
+.todo-input:focus {
+  background: #fafafa;
+  border-color: #cfcfcf;
+}
+
+.delete-btn {
+  border: none;
+  background: transparent;
+  color: var(--danger);
+  font-size: 22px;
+  cursor: pointer;
+  padding: 6px 10px;
+  line-height: 1;
+  border-radius: 8px;
+  transition: background 120ms ease, transform 120ms ease;
+}
+.delete-btn:hover,
+.delete-btn:focus-visible {
+  background: rgba(139,0,0,0.08);
+  transform: scale(1.05);
+}

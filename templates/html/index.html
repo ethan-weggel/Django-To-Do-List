@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1 id="title">To-Do List for {{ date }}</h1>
+      <button id="addBtn" class="add-btn" aria-label="Add new to-do item" title="Add item">+</button>
+    </header>
+
+    <ul id="list" class="todo-list" aria-live="polite"></ul>
+  </main>
+
+  <script defer src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
