@@ -3,8 +3,9 @@
   --card: #ffffff;
   --text: #111111;
   --muted: #dcdcdc;
-  --accent: #111111;      /* black header/plus outline */
-  --danger: #8b0000;      /* dark red for the X */
+  --accent: #111111;
+  --danger: #8b0000;
+  --ok: #00cc3d;
 }
 
 * { box-sizing: border-box; }
@@ -63,6 +64,27 @@ html, body {
   transform: translateY(-1px);
 }
 .add-btn:active { transform: translateY(0); }
+
+.save-btn {
+  block-size: 44px;
+  border: 2px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  font-size: 26px;
+  line-height: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform 120ms ease, background 120ms ease, color 120ms ease;
+  margin-top: 10px;
+}
+.save-btn:hover,
+.save-btn:focus-visible {
+  background: var(--ok);
+  color: #fff;
+  transform: translateY(-1px);
+}
+.save-btn:active { transform: translateY(0); }
 
 .todo-list {
   list-style: none;
